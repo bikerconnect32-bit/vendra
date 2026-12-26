@@ -1,0 +1,269 @@
+﻿.seller-dashboard {
+  width: min(1180px, 94%);
+  margin: 35px auto 70px;
+  color: #29251f;
+}
+
+.seller-dashboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.seller-eyebrow,
+.seller-card-label {
+  color: #9b7540;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.seller-dashboard-header h1 {
+  margin: 8px 0;
+  font-size: clamp(28px, 4vw, 38px);
+}
+
+.seller-dashboard-header p {
+  color: #777064;
+  margin: 0;
+}
+
+.seller-back-button,
+.seller-description-form button {
+  border: 0;
+  border-radius: 8px;
+  background: #29251f;
+  color: white;
+  padding: 12px 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.seller-welcome-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 28px;
+  border-radius: 14px;
+  background: #f5efe4;
+  border: 1px solid #eadfce;
+  margin-bottom: 22px;
+}
+
+.seller-welcome-card h2 {
+  font-size: 25px;
+  margin: 9px 0;
+}
+
+.seller-welcome-card p {
+  color: #746b5e;
+  margin: 0;
+}
+
+.seller-status {
+  display: inline-block;
+  padding: 8px 13px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.seller-status-active {
+  background: #e0f3e6;
+  color: #176b37;
+}
+
+.seller-status-pending {
+  background: #fff0cf;
+  color: #8b5c00;
+}
+
+.seller-status-rejected,
+.seller-status-suspended {
+  background: #fbe3e1;
+  color: #a52b24;
+}
+
+.seller-dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.seller-info-card,
+.seller-section-card,
+.seller-tool-card {
+  background: #fff;
+  border: 1px solid #e9e3d9;
+  border-radius: 13px;
+  padding: 23px;
+  box-shadow: 0 5px 18px rgba(40, 30, 15, 0.035);
+}
+
+.seller-code-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 13px 0 8px;
+}
+
+.seller-code-row strong {
+  font-size: 23px;
+  letter-spacing: 1px;
+}
+
+.seller-code-row button {
+  border: 1px solid #d9c9ae;
+  border-radius: 7px;
+  padding: 7px 12px;
+  background: #faf7f1;
+  color: #72552e;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.seller-info-card h3 {
+  margin: 12px 0 8px;
+  font-size: 22px;
+}
+
+.seller-info-card p,
+.seller-tool-card p {
+  color: #777064;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+.seller-section-card {
+  margin-bottom: 30px;
+}
+
+.seller-section-card h2 {
+  margin: 0 0 20px;
+  font-size: 21px;
+}
+
+.seller-detail-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #eee8df;
+}
+
+.seller-detail-list div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.seller-detail-list span {
+  color: #898174;
+  font-size: 12px;
+}
+
+.seller-detail-list strong {
+  overflow-wrap: anywhere;
+  font-size: 14px;
+}
+
+.seller-description-form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 11px;
+  margin-top: 22px;
+}
+
+.seller-description-form label {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.seller-description-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #ded6c9;
+  border-radius: 8px;
+  padding: 12px;
+  font: inherit;
+  resize: vertical;
+  outline-color: #a47b42;
+}
+
+.seller-description-form textarea:disabled {
+  background: #f7f5f1;
+  color: #777;
+}
+
+.seller-description-form button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.seller-edit-notice {
+  color: #8b5c00;
+  font-size: 13px;
+}
+
+.seller-success-message {
+  color: #176b37;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.seller-error-message {
+  color: #a52b24;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.seller-coming-title {
+  margin: 35px 0 18px;
+  font-size: 22px;
+}
+
+.seller-tool-card h3 {
+  margin: 0 0 8px;
+}
+
+.seller-tool-card span {
+  display: inline-block;
+  margin-top: 16px;
+  color: #9b7540;
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+@media (max-width: 650px) {
+  .seller-dashboard-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .seller-welcome-card {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 21px;
+  }
+
+  .seller-dashboard-grid,
+  .seller-detail-list {
+    grid-template-columns: 1fr;
+  }
+
+  .seller-code-row {
+    flex-wrap: wrap;
+  }
+
+  .seller-code-row strong {
+    font-size: 20px;
+  }
+}

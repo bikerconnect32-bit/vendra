@@ -28,3 +28,19 @@ dist-ssr
 .env.*
 !.env.example
 *.pem
+
+.secrets/
+/amplify.local.json
+
+# VENDRA local Amplify files
+.amplify.local.json*
+amplify.frontend-backup.jsonc
+
+
+# VENDRA local backups - never push to GitHub
+database-backups/
+*.bak
+*.backup
+*.backup-*
+*.backup_*
+.gitignore.backup_*
